@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="card">
+    <div class="section-head">
+        <h2>Attendance Logs</h2>
+        <p>View all recorded attendance entries.</p>
+    </div>
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Student ID</th>
+                    <th>Name</th>
+                    <th>Department</th>
+                    <th>Year</th>
+                    <th>Date</th>
+                    <th>Time</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for log in logs %}
+                <tr>
+                    <td>{{ log.student_id }}</td>
+                    <td>{{ log.name }}</td>
+                    <td>{{ log.dept }}</td>
+                    <td>{{ log.year }}</td>
+                    <td>{{ log.date }}</td>
+                    <td>{{ log.time }}</td>
+                    <td><span class="status-pill">{{ log.status }}</span></td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</section>
+{% endblock %}

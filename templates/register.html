@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="page-grid">
+    <section class="card form-card">
+        <div class="section-head">
+            <h2>Register Student</h2>
+            <p>Enter the student details to generate a QR code.</p>
+        </div>
+
+        <form method="POST" class="modern-form">
+            <div class="form-row">
+                <div>
+                    <label>Student ID</label>
+                    <input type="text" name="student_id" required>
+                </div>
+                <div>
+                    <label>Name</label>
+                    <input type="text" name="name" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div>
+                    <label>Department</label>
+                    <input type="text" name="dept" required>
+                </div>
+                <div>
+                    <label>Year</label>
+                    <input type="text" name="year" required>
+                </div>
+            </div>
+
+            <button type="submit" class="btn">Register & Generate QR</button>
+        </form>
+    </section>
+
+    {% if qr_file %}
+    <section class="card qr-preview">
+        <div class="section-head">
+            <h2>Generated QR</h2>
+            <p>You can view and download the QR code below.</p>
+        </div>
+
+        <img src="{{ url_for('static', filename='qr_codes/' + qr_file) }}" alt="Generated QR Code" class="qr-image">
+
+        <a href="{{ url_for('static', filename='qr_codes/' + qr_file) }}" download class="btn btn-light">
+            Download QR
+        </a>
+    </section>
+    {% endif %}
+</div>
+{% endblock %}

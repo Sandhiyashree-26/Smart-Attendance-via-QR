@@ -1,0 +1,20 @@
+[
+    {
+        "student_id": "23MID0158",
+        "name": "Sandhiyashree T",
+        "dept": "MID",
+        "year": "3rd year",
+        "date": "2026-05-27",
+        "time": "22:15:48",
+        "status": "Present"
+    },
+    {
+        "student_id": "23MID0175",
+        "name": "Rakshitha S",
+        "dept": "MID",
+        "year": "3rd year",
+        "date": "2026-05-27",
+        "time": "22:17:27",
+        "status": "Present"
+    }
+]

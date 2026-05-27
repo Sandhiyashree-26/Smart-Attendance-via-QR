@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="card action-card">
+    <div class="section-head">
+        <h2>Mark Attendance</h2>
+        <p>Start the webcam scanner and show the student QR code.</p>
+    </div>
+
+    <div class="scan-box">
+        <div class="scan-icon">📷</div>
+        <h3>QR Scanner Ready</h3>
+        <p>Click the button below to open the webcam scanner and mark attendance.</p>
+        <a href="{{ url_for('start_scan') }}" class="btn">Start QR Scan</a>
+    </div>
+</section>
+{% endblock %}

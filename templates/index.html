@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero-card">
+    <div>
+        <span class="tag">Attendance System</span>
+        <h2>Welcome back</h2>
+        <p>
+            Use this dashboard to register students, generate QR codes,
+            scan attendance, and monitor logs in one place.
+        </p>
+        <div class="hero-actions">
+            <a href="{{ url_for('register') }}" class="btn">Register Student</a>
+            <a href="{{ url_for('attendance') }}" class="btn btn-light">Start Attendance</a>
+        </div>
+    </div>
+</section>
+
+<section class="grid-cards">
+    <div class="stat-card">
+        <h3>Student Registration</h3>
+        <p>Add new students and create QR codes instantly.</p>
+    </div>
+    <div class="stat-card">
+        <h3>QR Scanning</h3>
+        <p>Use laptop webcam to scan and mark attendance quickly.</p>
+    </div>
+    <div class="stat-card">
+        <h3>Attendance Logs</h3>
+        <p>Track date, time, and status in a clean record table.</p>
+    </div>
+</section>
+{% endblock %}
